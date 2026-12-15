@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MailMigrator.Core/MailMigrator.Core.csproj" />
+    <Project Path="src/MailMigrator.Desktop/MailMigrator.Desktop.csproj" />
+    <Project Path="src/MailMigrator.Tests/MailMigrator.Tests.csproj" />
+  </Folder>
+</Solution>

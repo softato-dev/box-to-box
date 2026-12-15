@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  mailmigrator:
+    build: .
+    image: mailmigrator:latest
+    container_name: mailmigrator
+    environment:
+      - DISPLAY=${DISPLAY:-:0}
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      - ./data:/app/data
+    network_mode: host
+    stdin_open: true
+    tty: true
