@@ -1,4 +1,4 @@
-namespace MailMigrator.Core.Models;
+namespace BoxToBox.Core.Models;
 
 /// <summary>
 /// Represents a calendar event for migration operations.

@@ -1,7 +1,7 @@
 using System.Security.Cryptography;
-using MailMigrator.Core.Common;
+using BoxToBox.Core.Common;
 
-namespace MailMigrator.Core.Services;
+namespace BoxToBox.Core.Services;
 
 /// <summary>
 /// Provides AES-256 encryption for email data at rest.

@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-1. Launch MailMigrator
+1. Launch BoxToBox
 2. Click "New Migration Job"
 3. Enter source server details (IMAP server, credentials)
 4. Enter destination server details
@@ -12,12 +12,12 @@
 
 ## Supported Protocols
 
-| Protocol | Description | Default Port |
-|----------|-------------|--------------|
-| IMAP | Email retrieval | 993 (SSL) |
-| CalDAV | Calendar synchronization | 443 (SSL) |
-| CardDAV | Contact synchronization | 443 (SSL) |
-| Microsoft Graph API | Microsoft 365 integration | 443 (SSL) |
+| Protocol            | Description               | Default Port |
+| ------------------- | ------------------------- | ------------ |
+| IMAP                | Email retrieval           | 993 (SSL)    |
+| CalDAV              | Calendar synchronization  | 443 (SSL)    |
+| CardDAV             | Contact synchronization   | 443 (SSL)    |
+| Microsoft Graph API | Microsoft 365 integration | 443 (SSL)    |
 
 ## Encryption
 

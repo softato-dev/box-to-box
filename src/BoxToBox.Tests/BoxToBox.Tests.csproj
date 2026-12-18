@@ -5,12 +5,12 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <IsTestProject>true</IsTestProject>
-    <RootNamespace>MailMigrator.Tests</RootNamespace>
-    <AssemblyName>MailMigrator.Tests</AssemblyName>
+    <RootNamespace>BoxToBox.Tests</RootNamespace>
+    <AssemblyName>BoxToBox.Tests</AssemblyName>
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="../MailMigrator.Core/MailMigrator.Core.csproj" />
+    <ProjectReference Include="../BoxToBox.Core/BoxToBox.Core.csproj" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageReference Include="xunit" Version="2.9.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2">

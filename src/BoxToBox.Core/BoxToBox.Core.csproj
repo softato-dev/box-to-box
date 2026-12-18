@@ -4,17 +4,17 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <RootNamespace>MailMigrator.Core</RootNamespace>
-    <AssemblyName>MailMigrator.Core</AssemblyName>
+    <RootNamespace>BoxToBox.Core</RootNamespace>
+    <AssemblyName>BoxToBox.Core</AssemblyName>
     <Version>1.0.0</Version>
     <Authors>Robots4u</Authors>
     <Company>Robots4u</Company>
-    <Product>MailMigrator Core Library</Product>
+    <Product>BoxToBox Core Library</Product>
     <Description>Core library for email and calendar migration tool with IMAP/CalDAV/CardDAV support and local encryption.</Description>
     <Copyright>Copyright (c) 2026 Robots4u. All rights reserved.</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/robots4u/mailmigrator</RepositoryUrl>
-    <PackageProjectUrl>https://github.com/robots4u/mailmigrator</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/robots4u/boxtobox</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/robots4u/boxtobox</PackageProjectUrl>
     <PackageTags>email;calendar;migration;imap;caldav;carddav;backup;encryption</PackageTags>
   </PropertyGroup>
 

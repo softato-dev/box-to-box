@@ -1,8 +1,8 @@
-using MailMigrator.Core.Models;
-using MailMigrator.Core.Common;
+using BoxToBox.Core.Models;
+using BoxToBox.Core.Common;
 using Microsoft.Extensions.Logging;
 
-namespace MailMigrator.Core.Services;
+namespace BoxToBox.Core.Services;
 
 /// <summary>
 /// IMAP client implementation for email migration operations.

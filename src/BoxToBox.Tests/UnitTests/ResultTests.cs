@@ -1,7 +1,7 @@
-using MailMigrator.Core.Common;
+using BoxToBox.Core.Common;
 using Xunit;
 
-namespace MailMigrator.Tests.UnitTests;
+namespace BoxToBox.Tests.UnitTests;
 
 public class ResultTests
 {

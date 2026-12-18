@@ -1,7 +1,7 @@
-using MailMigrator.Core.Services;
+using BoxToBox.Core.Services;
 using Xunit;
 
-namespace MailMigrator.Tests.UnitTests;
+namespace BoxToBox.Tests.UnitTests;
 
 public class EncryptionTests
 {

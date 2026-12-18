@@ -1,4 +1,4 @@
-namespace MailMigrator.Core.Services;
+namespace BoxToBox.Core.Services;
 
 /// <summary>
 /// Interface for encryption service to encrypt/decrypt email data locally.

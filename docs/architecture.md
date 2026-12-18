@@ -2,13 +2,13 @@
 
 ## Overview
 
-MailMigrator follows a layered architecture with clear separation of concerns:
+BoxToBox follows a layered architecture with clear separation of concerns:
 
 ```
 ┌─────────────────────────────────────────┐
-│     MailMigrator.Desktop (Avalonia UI)   │
+│     BoxToBox.Desktop (Avalonia UI)   │
 ├─────────────────────────────────────────┤
-│     MailMigrator.Core (Business Logic)   │
+│     BoxToBox.Core (Business Logic)   │
 ├─────────────────────────────────────────┤
 │     External Protocols (IMAP, CalDAV)    │
 └─────────────────────────────────────────┘
@@ -16,18 +16,21 @@ MailMigrator follows a layered architecture with clear separation of concerns:
 
 ## Layers
 
-### 1. Presentation Layer (MailMigrator.Desktop)
+### 1. Presentation Layer (BoxToBox.Desktop)
+
 - Avalonia UI for cross-platform desktop
 - ViewModels for data binding
 - Views for user interaction
 
-### 2. Business Logic Layer (MailMigrator.Core)
+### 2. Business Logic Layer (BoxToBox.Core)
+
 - Migration orchestration
 - Protocol clients (IMAP, CalDAV, CardDAV)
 - Encryption services
 - Data models
 
 ### 3. Data Access Layer
+
 - Protocol-specific implementations
 - Local storage for encryption keys
 - Migration job persistence

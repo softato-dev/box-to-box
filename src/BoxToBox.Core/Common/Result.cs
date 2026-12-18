@@ -1,4 +1,4 @@
-namespace MailMigrator.Core.Common;
+namespace BoxToBox.Core.Common;
 
 /// <summary>
 /// Represents the result of an operation with success/failure status.

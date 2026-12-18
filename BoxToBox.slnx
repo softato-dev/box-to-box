@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BoxToBox.Core/BoxToBox.Core.csproj" />
+    <Project Path="src/BoxToBox.Desktop/BoxToBox.Desktop.csproj" />
+    <Project Path="src/BoxToBox.Tests/BoxToBox.Tests.csproj" />
+  </Folder>
+</Solution>

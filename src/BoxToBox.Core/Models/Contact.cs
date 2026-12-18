@@ -1,4 +1,4 @@
-namespace MailMigrator.Core.Models;
+namespace BoxToBox.Core.Models;
 
 /// <summary>
 /// Represents a contact for migration operations.

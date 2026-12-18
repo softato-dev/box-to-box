@@ -1,10 +1,10 @@
-version: '3.8'
+version: "3.8"
 
 services:
-  mailmigrator:
+  boxtobox:
     build: .
-    image: mailmigrator:latest
-    container_name: mailmigrator
+    image: boxtobox:latest
+    container_name: boxtobox
     environment:
       - DISPLAY=${DISPLAY:-:0}
     volumes:

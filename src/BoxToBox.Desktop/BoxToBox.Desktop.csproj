@@ -5,13 +5,13 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <RootNamespace>MailMigrator.Desktop</RootNamespace>
-    <AssemblyName>MailMigrator.Desktop</AssemblyName>
+    <RootNamespace>BoxToBox.Desktop</RootNamespace>
+    <AssemblyName>BoxToBox.Desktop</AssemblyName>
     <Version>1.0.0</Version>
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="../MailMigrator.Core/MailMigrator.Core.csproj" />
+    <ProjectReference Include="../BoxToBox.Core/BoxToBox.Core.csproj" />
     <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="11.0.1" />
   </ItemGroup>

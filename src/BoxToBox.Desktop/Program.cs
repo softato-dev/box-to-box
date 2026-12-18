@@ -1,14 +1,14 @@
-using MailMigrator.Core.Models;
-using MailMigrator.Core.Services;
+using BoxToBox.Core.Models;
+using BoxToBox.Core.Services;
 using Microsoft.Extensions.Logging;
 
-namespace MailMigrator.Desktop;
+namespace BoxToBox.Desktop;
 
 class Program
 {
     static async Task Main(string[] args)
     {
-        Console.WriteLine("=== MailMigrator - Email & Calendar Migration Tool ===");
+        Console.WriteLine("=== BoxToBox - Email & Calendar Migration Tool ===");
         Console.WriteLine();
 
         // Create services

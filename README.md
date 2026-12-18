@@ -1,8 +1,8 @@
-# MailMigrator - Email & Calendar Migration Tool
+# BoxToBox - Email & Calendar Migration Tool
 
 ## Overview
 
-MailMigrator is an open-source desktop application for migrating email, calendar, and contact data between different providers. It supports IMAP, CalDAV, CardDAV, and Microsoft Graph API protocols, with local encryption for data privacy.
+BoxToBox is an open-source desktop application for migrating email, calendar, and contact data between different providers. It supports IMAP, CalDAV, CardDAV, and Microsoft Graph API protocols, with local encryption for data privacy.
 
 ## Features
 
@@ -16,10 +16,10 @@ MailMigrator is an open-source desktop application for migrating email, calendar
 ## Architecture
 
 ```
-MailMigrator/
-├── MailMigrator.Core/     # Core library (models, services, interfaces)
-├── MailMigrator.Desktop/  # Avalonia UI desktop application
-└── MailMigrator.Tests/    # Unit and integration tests
+BoxToBox/
+├── BoxToBox.Core/     # Core library (models, services, interfaces)
+├── BoxToBox.Desktop/  # Avalonia UI desktop application
+└── BoxToBox.Tests/    # Unit and integration tests
 ```
 
 ## Prerequisites
@@ -31,21 +31,21 @@ MailMigrator/
 
 ```bash
 cd src
-dotnet build MailMigrator.slnx
+dotnet build BoxToBox.slnx
 ```
 
 ## Running
 
 ```bash
-cd src/MailMigrator.Desktop
+cd src/BoxToBox.Desktop
 dotnet run
 ```
 
 ## Docker
 
 ```bash
-docker build -t mailmigrator .
-docker run -it mailmigrator
+docker build -t boxtobox .
+docker run -it boxtobox
 ```
 
 ## Configuration
